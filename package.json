@@ -1,0 +1,11 @@
+{
+  "name": "youtube-automation",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel dev",
+    "build": "pnpm --parallel build",
+    "generate:video": "node apps/api/dist/workflows/createVideo.js",
+    "test:services": "node apps/api/src/test-services.js"
+  }
+}

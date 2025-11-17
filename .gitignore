@@ -1,0 +1,16 @@
+node_modules/
+dist/
+output/
+cache/
+.env
+.env.local
+*.log
+.DS_Store
+.remotion/
+test_*.wav
+test_*.mp3
+*.pyc
+__pycache__/
+venv/
+.vscode/
+.idea/
